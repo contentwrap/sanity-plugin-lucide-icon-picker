@@ -1,12 +1,12 @@
 <div align="center">
-  <h1>Sanity Lucide Icon Picker</h1>
-  <h3>A beautiful icon picker plugin for Sanity Studio with 1,600+ Lucide icons.</h3>
-  <p><em>Developed and maintained by <a href="https://contentwrap.io" target="_blank">ContentWrap</a></em></p>
+  <h1>Sanity Lucide Icon Picker (Sanity v4 compatibility)</h1>
+  <h3>A Lucide icon picker plugin for Sanity Studio v4 with 1,600+ icons.</h3>
+  <p><em>Fork maintained by @fredcorr</em></p>
 
-  <img src="https://img.shields.io/npm/v/sanity-plugin-lucide-icon-picker" alt="npm version" />
+  <img src="https://img.shields.io/npm/v/@fredcorr/sanity-plugin-lucide-icon-picker" alt="npm version" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Sanity-F03E2F?logo=sanity&logoColor=white" alt="Sanity" />
-  <img src="https://img.shields.io/npm/l/sanity-plugin-lucide-icon-picker?style&color=5D6D7E" alt="MIT License" />
+  <img src="https://img.shields.io/npm/l/@fredcorr/sanity-plugin-lucide-icon-picker?style&color=5D6D7E" alt="MIT License" />
 
   <br>
   <br>
@@ -27,14 +27,29 @@
 
 ---
 
+## Compatibility Update
+
+This fork is a dependency-compatibility update only:
+
+- Updated peer dependencies for Sanity Studio v4 and @sanity/ui v3
+- No functional changes intended
+
+---
+
+## Personal Use
+
+This fork is intended for personal use only and is not published to npm.
+
+---
+
 ## Installation
 
 ```sh
-pnpm add sanity-plugin-lucide-icon-picker
+pnpm add @fredcorr/sanity-plugin-lucide-icon-picker
 # or
-yarn add sanity-plugin-lucide-icon-picker
+yarn add @fredcorr/sanity-plugin-lucide-icon-picker
 # or
-npm install sanity-plugin-lucide-icon-picker
+npm install @fredcorr/sanity-plugin-lucide-icon-picker
 ```
 
 ---
@@ -46,7 +61,7 @@ npm install sanity-plugin-lucide-icon-picker
 ```ts
 // sanity.config.ts
 import { defineConfig } from 'sanity';
-import { lucideIconPicker } from 'sanity-plugin-lucide-icon-picker';
+import { lucideIconPicker } from '@fredcorr/sanity-plugin-lucide-icon-picker';
 
 export default defineConfig({
   // ...
@@ -140,8 +155,10 @@ For optimal frontend performance:
 
 ## Requirements
 
-- Sanity Studio v3 or v4
-- React 18 or 19
+- Sanity Studio v4
+- @sanity/ui v3
+- React 18
+- styled-components 6.1
 - TypeScript (recommended)
 
 ---
@@ -152,6 +169,6 @@ MIT © ContentWrap
 
 ---
 
-## About the Developer
+## Fork Notes
 
-This package is developed and maintained by [ContentWrap](https://contentwrap.io), a digital product agency specializing in Sanity and modern web development.
+This package is a fork of the original plugin by [ContentWrap](https://contentwrap.io). It only updates dependencies to support Sanity Studio v4 and @sanity/ui v3.
