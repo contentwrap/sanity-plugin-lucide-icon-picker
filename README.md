@@ -140,8 +140,8 @@ For optimal frontend performance:
 
 ## Requirements
 
-- Sanity Studio v3 or v4
-- React 18 or 19
+- Sanity Studio v6.27 or later, or v7
+- React 19.2.2 or later
 - TypeScript (recommended)
 
 ---
