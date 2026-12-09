@@ -5,7 +5,15 @@ export default defineConfig({
   tsconfig: 'tsconfig.dist.json',
 
   // External dependencies (don't bundle these)
-  external: ['react', 'react-dom', 'sanity', '@sanity/ui', '@sanity/icons'],
+  deps: {
+    neverBundle: [
+      'react',
+      'react-dom',
+      'sanity',
+      '@sanity/ui',
+      '@sanity/icons',
+    ],
+  },
 
   // Bundle optimizations
   minify: true,

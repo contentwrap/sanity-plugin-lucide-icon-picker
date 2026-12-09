@@ -27,12 +27,10 @@
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.js",
       "default": "./dist/index.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
@@ -42,7 +40,10 @@
   ],
   "sanityPlugin": {
     "verifyPackage": {
+      "bannedFiles": false,
       "eslintImports": false,
+      "oxfmt": false,
+      "oxlint": false,
       "sanityV2Json": false
     }
   },
@@ -55,13 +56,15 @@
     "watch": "pkg-utils watch --strict"
   },
   "dependencies": {
+    "@sanity/icons": "^3.7.0",
+    "@sanity/ui": "^2.0.0",
     "lucide-react": "^0.532.0"
   },
   "devDependencies": {
     "@sanity/browserslist-config": "^1.0.5",
     "@sanity/incompatible-plugin": "^1.0.5",
-    "@sanity/pkg-utils": "^7.8.10",
-    "@sanity/plugin-kit": "^4.0.19",
+    "@sanity/pkg-utils": "^14.3.5",
+    "@sanity/plugin-kit": "^12.0.0",
     "@trivago/prettier-plugin-sort-imports": "^5.2.2",
     "@types/react": "^19.1.8",
     "@typescript-eslint/eslint-plugin": "^8.35.0",
@@ -74,17 +77,21 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "prettier": "^3.6.2",
     "prettier-plugin-packagejson": "^2.5.17",
-    "typescript": "^5.8.3"
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "@sanity/icons": "^3.7.0",
-    "@sanity/ui": "^2.0.0",
-    "react": "^18 || ^19",
-    "sanity": "^3"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   },
-  "packageManager": "pnpm@9.15.1+sha512.1acb565e6193efbebda772702950469150cf12bcc764262e7587e71d19dc98a423dff9536e57ea44c49bdf790ff694e83c27be5faa23d67e0c033b583be4bfcf"
+  "packageManager": "pnpm@9.15.1+sha512.1acb565e6193efbebda772702950469150cf12bcc764262e7587e71d19dc98a423dff9536e57ea44c49bdf790ff694e83c27be5faa23d67e0c033b583be4bfcf",
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./package.json": "./package.json"
+    }
+  }
 }
